@@ -21,7 +21,7 @@ let counterBtn = document.querySelector('.header__counter');
 
 if (counterBtn) {
 
-    let sessionVisited = sessionStorage.getItem('sessionVisited');
+    let sessionVisited = sessionStorage.getItem('sessionVisited'); 
     let visitCount = localStorage.getItem('visitCount');
     
     if (visitCount === null) {
